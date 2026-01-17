@@ -29,6 +29,7 @@ export interface LocationType {
   distance: number
   duration: number
   googlePlaceId?: string
+  id: number;
 }
 
 export type IconSvgProps = SVGProps<SVGSVGElement> & {
